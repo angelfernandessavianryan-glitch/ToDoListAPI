@@ -7,6 +7,6 @@
         public string Email { get; set; } = string.Empty;
         public string PasswordHash { get; set; } = string.Empty;
 
-        public ICollection<Tarefa> Tarefas { get; set; } = new List<Tarefa>()
+        public ICollection<Tarefa> Tarefas { get; set; } = new List<Tarefa>();
     }
 }
